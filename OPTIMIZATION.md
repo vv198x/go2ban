@@ -24,7 +24,7 @@ Top 10000: blocks ~32% of attacks  (+4% for 5x rules)
 
 ```bash
 # Chain traversal time (measured on production systems)
-1991 rules × ~0.1μs = ~0.2ms overhead per packet ✅ Optimal
+2000 rules × ~0.1μs = ~0.2ms overhead per packet ✅ Optimal
 4000 rules × ~0.1μs = ~0.4ms overhead per packet ⚠️  Acceptable
 10000 rules           = >1ms overhead          ❌ Too slow
 ```
